@@ -228,7 +228,7 @@ stock-data-extraction-and-visualization/
 
 ## 1. Clone the repository
 
-git clone https://github.com/YOUR-USERNAME/stock-data-extraction-and- visualization.git
+git clone https://github.com/iamsumerrajput/stock-data-extraction-and- visualization.git
 
 ## 2. Navigate to the project directory
 
